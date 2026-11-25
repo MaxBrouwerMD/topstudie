@@ -64,3 +64,18 @@ Een PIF bijwerken (nieuwe versie)
  4. Upload de gewijzigde bestanden opnieuw naar GitHub (of commit via
     GitHub Desktop). Binnen een minuut staat de nieuwe versie online.
 Zo kan nooit per ongeluk een oude versie worden geprint.
+
+
+Indeling van de site (bijgewerkt 25-11-2026)
+--------------------------------------------
+  index.html              homepage: twee knoppen, zorgverleners of patienten
+  zorgverleners/          keuze van de studie + de drie studies naast elkaar
+  top1/ top2/ top4/       voor zorgverleners: PIF's bovenaan, daaronder de studie
+                          in het kort en de werkafspraken
+  patient/                keuze van het onderzoek voor patienten en ouders
+  patient/top1/ top2/ top4/   korte uitleg per onderzoek (Nederlands)
+  patient/en/ en patient/.../en/   dezelfde pagina's in het Engels
+  pif/                    de twaalf PDF's
+
+De patientenpagina's zijn een korte samenvatting van de informatiebrieven.
+Verandert een PIF inhoudelijk, pas dan ook de bijbehorende patientenpagina aan.
