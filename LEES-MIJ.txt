@@ -1,0 +1,66 @@
+TOPstudie – patiënteninformatie online zetten
+==============================================
+
+Dit pakket is een complete website. Hij hoeft alleen nog op internet te
+staan, op topstudie.ticketsaver.nl. Dat gaat in twee delen: de site op
+GitHub Pages zetten (gratis), en bij Squarespace het subdomein ernaartoe
+laten wijzen. Samen ongeveer 15 minuten.
+
+Inhoud van dit pakket
+---------------------
+  index.html          homepage met de drie studies
+  top1/ top2/ top4/   per studie een pagina met de downloads
+  pif/                de twaalf PDF's
+  CNAME               vertelt GitHub welk domein hoort bij deze site
+  .nojekyll           technisch bestandje, laten staan
+
+
+DEEL 1 – Site op GitHub Pages zetten
+-------------------------------------
+ 1. Ga naar github.com, log in en klik rechtsboven op "+" > "New repository".
+ 2. Naam: topstudie   Zet op "Public" (nodig voor gratis Pages). Klik "Create".
+ 3. Klik op "uploading an existing file". Sleep ALLE bestanden en mappen uit
+    deze map in het venster (index.html, de mappen top1/top2/top4/pif,
+    CNAME en .nojekyll). Klik onderaan op "Commit changes".
+    Lukt het slepen van mappen niet in de browser, gebruik dan GitHub
+    Desktop (dat heb je al): File > Add local repository > deze map kiezen
+    > Publish.
+ 4. Ga in de repository naar Settings > Pages (linkermenu).
+    Bij "Source" kies "Deploy from a branch", branch "main", map "/ (root)".
+    Klik Save.
+ 5. Op dezelfde pagina bij "Custom domain" staat nu al
+    topstudie.ticketsaver.nl (dat komt uit het CNAME-bestand). Zo niet, vul
+    het in en klik Save.
+    Vink "Enforce HTTPS" aan zodra dat kan (soms pas na een paar minuten).
+
+
+DEEL 2 – Subdomein instellen bij Squarespace
+--------------------------------------------
+ 1. Ga naar Squarespace > Domains > ticketsaver.nl > DNS settings
+    (soms "Advanced settings" of "DNS").
+ 2. Voeg een record toe:
+       Type:  CNAME
+       Host:  topstudie
+       Data:  MaxBrouwerMD.github.io
+    (vervang MaxBrouwerMD door je GitHub-gebruikersnaam als die anders is;
+    altijd eindigen op .github.io, zonder https:// en zonder /topstudie)
+ 3. Opslaan. DNS-wijzigingen duren meestal 5 tot 30 minuten, soms een paar uur.
+
+
+Klaar
+-----
+Open https://topstudie.ticketsaver.nl. Zie je de pagina, dan werkt het.
+Krijg je een GitHub-foutmelding, wacht dan even en ververs; DNS is vaak nog
+aan het doorkomen.
+
+
+Een PIF bijwerken (nieuwe versie)
+---------------------------------
+ 1. Zet de nieuwe PDF in de map pif/ met een nieuwe naam waarin het
+    versienummer staat, bijvoorbeeld TOP4-PIF-tot-12-jaar-v2.2-NL.pdf.
+ 2. Verwijder de oude PDF uit pif/.
+ 3. Pas in de bijbehorende pagina (bijv. top4/index.html) de bestandsnaam
+    en het versienummer aan.
+ 4. Upload de gewijzigde bestanden opnieuw naar GitHub (of commit via
+    GitHub Desktop). Binnen een minuut staat de nieuwe versie online.
+Zo kan nooit per ongeluk een oude versie worden geprint.
