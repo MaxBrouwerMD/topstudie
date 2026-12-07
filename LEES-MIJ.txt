@@ -66,16 +66,26 @@ Een PIF bijwerken (nieuwe versie)
 Zo kan nooit per ongeluk een oude versie worden geprint.
 
 
-Indeling van de site (bijgewerkt 25-11-2026)
+Indeling van de site (bijgewerkt 07-12-2026)
 --------------------------------------------
   index.html              homepage: twee knoppen, zorgverleners of patienten
-  zorgverleners/          keuze van de studie + de drie studies naast elkaar
+  zorgverleners/          keuze van de studie (vier tegels)
   top1/ top2/ top4/       voor zorgverleners: PIF's bovenaan, daaronder de studie
                           in het kort en de werkafspraken
+  top3/                   voor zorgverleners: informatieve pagina over de
+                          Seymour-fractuur en het dossieronderzoek (geen PIF's,
+                          geen werkafspraken, nog geen uitkomsten)
   patient/                keuze van het onderzoek voor patienten en ouders
-  patient/top1/ top2/ top4/   korte uitleg per onderzoek (Nederlands)
+  patient/top1/ top2/ top3/ top4/   korte uitleg per onderzoek (Nederlands)
   patient/en/ en patient/.../en/   dezelfde pagina's in het Engels
-  pif/                    de twaalf PDF's
+  pif/                    de twaalf PDF's (TOP 3 heeft geen PDF op de site)
+
+Kleuren (gelijk aan de presentaties)
+------------------------------------
+  Algemene pagina's   teal         #0F6B5F
+  TOP 1 en TOP 2      bordeaux     #7A1F3D
+  TOP 3               oranje       #A84E0E
+  TOP 4               donkerblauw  #1F3864
 
 De patientenpagina's zijn een korte samenvatting van de informatiebrieven.
 Verandert een PIF inhoudelijk, pas dan ook de bijbehorende patientenpagina aan.

@@ -9,9 +9,10 @@
 <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <style>
-:root{--bg:#F6F8FB;--card:#fff;--ink:#14213D;--muted:#5B6473;--line:#E3E8EF;--accent:#1F5FBF;--accent-ink:#fff;--soft:#EAF1FB}
-body.pt{--accent:#0F7B6C;--soft:#E3F4F0;--bg:#F6FAF9}
-.pt-scope{--accent:#0F7B6C;--soft:#E3F4F0}
+:root{--bg:#F6F8FB;--card:#fff;--ink:#14213D;--muted:#5B6473;--line:#E3E8EF;--accent:#0F6B5F;--accent-ink:#fff;--soft:#E7F4F1}
+.s-top1,.s-top2{--accent:#7A1F3D;--soft:#F8EDF1}
+.s-top3{--accent:#A84E0E;--soft:#FCF1E8}
+.s-top4{--accent:#1F3864;--soft:#EDF1F7}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
@@ -33,7 +34,6 @@ h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
 .kies{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
 .kies a{display:block;text-decoration:none;border-radius:14px;padding:16px 18px;font-weight:700;font-size:17px;color:#fff;background:var(--accent)}
 .kies a small{display:block;font-weight:500;font-size:14px;opacity:.92;margin-top:2px}
-.kies a.p{background:#0F7B6C}
 .hero{text-align:center;padding:26px 0 6px}
 .hero h1{font-size:32px}
 .hero .lead{margin:0 auto}
@@ -48,9 +48,9 @@ h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
 .tile span{margin-bottom:18px}
 .tile i{font-style:normal;margin-top:auto;background:var(--accent);color:#fff;font-weight:600;font-size:15px;padding:10px 20px;border-radius:999px}
 .tiles.three{grid-template-columns:repeat(3,1fr);max-width:none;gap:16px}
-.tiles.three .tile{padding:28px 16px 24px}
+.tiles.three .tile,.tiles.four .tile{padding:28px 18px 24px}
 .tile .num{width:84px;height:84px;border-radius:50%;background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-weight:800;font-size:22px;letter-spacing:.02em}
-.tiles.three .tile b{font-size:19px}
+.tiles.three .tile b,.tiles.four .tile b{font-size:19px}
 .kort{margin-top:16px;display:grid;gap:12px}
 .kort .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
 .kort .item h3{font-size:16px;margin-bottom:3px}
@@ -123,10 +123,10 @@ table.ov tbody th{font-weight:600;width:150px}
 .summary{margin-top:22px;background:var(--soft);border-radius:12px;padding:14px 18px;font-size:15px}
 footer{border-top:1px solid var(--line);padding:22px 0;font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media (max-width:640px){.tiles,.tiles.three{grid-template-columns:1fr;gap:14px;margin-top:22px}.tile .num{width:64px;height:64px;font-size:18px;margin-bottom:10px}.hero{padding:6px 0 0}.hero h1{font-size:26px}.tile{padding:22px 18px 20px}.tile .ico{width:72px;height:72px;margin-bottom:12px}.tile .ico svg{width:40px;height:40px}.tile b{font-size:21px}.tile span{margin-bottom:14px}.kies{grid-template-columns:1fr}h1{font-size:25px}.file{flex-wrap:wrap}.dl{width:100%;text-align:center}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.facts .row{grid-template-columns:1fr;gap:2px}.pif,.aud{padding:18px 14px 20px}table.ov{min-width:520px;font-size:13px}table.ov th,table.ov td{padding:9px 10px}table.ov tbody th{width:104px}}
+@media (max-width:640px){.tiles,.tiles.three,.tiles.four{grid-template-columns:1fr;gap:14px;margin-top:22px}.tile .num{width:64px;height:64px;font-size:18px;margin-bottom:10px}.hero{padding:6px 0 0}.hero h1{font-size:26px}.tile{padding:22px 18px 20px}.tile .ico{width:72px;height:72px;margin-bottom:12px}.tile .ico svg{width:40px;height:40px}.tile b{font-size:21px}.tile span{margin-bottom:14px}.kies{grid-template-columns:1fr}h1{font-size:25px}.file{flex-wrap:wrap}.dl{width:100%;text-align:center}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.facts .row{grid-template-columns:1fr;gap:2px}.pif,.aud{padding:18px 14px 20px}table.ov{min-width:520px;font-size:13px}table.ov th,table.ov td{padding:9px 10px}table.ov tbody th{width:104px}}
 </style>
 </head>
-<body class="pt">
+<body class="">
 <header><div class="wrap">
   <a class="brand" href="../../index.html"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22V9a4 4 0 0 1 8 0v13"/><path d="M10 11.6V9.3a2 2 0 0 1 4 0v2.3z"/><path d="M10.4 17.2h3.2"/></svg>TOP<span>studie</span><small>OLVG, Amsterdam</small></a>
   <nav class="nav"><a href="../../zorgverleners/">Voor zorgverleners</a><a class="on" href="../../patient/en/">For patients</a></nav>
@@ -138,20 +138,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <h1>For patients and parents</h1>
 <p class="lead">Choose the study that you or your child has been asked to take part in.</p>
 </div>
-<div class="tiles three">
-  <a class="tile" href="../top1/en/">
+<div class="tiles four">
+  <a class="tile s-top1" href="../top1/en/">
     <div class="num">TOP 1</div>
     <b>Dislodged fingernail</b>
     <span>Adults, 16 years and older</span>
     <i>Read the explanation &rarr;</i>
   </a>
-  <a class="tile" href="../top2/en/">
+  <a class="tile s-top2" href="../top2/en/">
     <div class="num">TOP 2</div>
     <b>Dislodged fingernail</b>
     <span>Children up to 15 years</span>
     <i>Read the explanation &rarr;</i>
   </a>
-  <a class="tile" href="../top4/en/">
+  <a class="tile s-top3" href="../top3/en/">
+    <div class="num">TOP 3</div>
+    <b>Fingertip fracture in children</b>
+    <span>Seymour fracture, treated earlier at OLVG</span>
+    <i>Read the explanation &rarr;</i>
+  </a>
+  <a class="tile s-top4" href="../top4/en/">
     <div class="num">TOP 4</div>
     <b>Fingertip wound</b>
     <span>Children and adults</span>
@@ -162,7 +168,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 </div></main>
 <footer><div class="wrap">
   <span>Questions: <a href="mailto:m.brouwer2@olvg.nl">m.brouwer2@olvg.nl</a></span>
-  <span>Last updated 25-11-2026</span>
+  <span>Last updated 07-12-2026</span>
 </div></footer>
 </body>
 </html>
